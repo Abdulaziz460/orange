@@ -73,3 +73,7 @@ require (
 	modernc.org/memory v1.5.0 // indirect
 	modernc.org/sqlite v1.23.1 // indirect
 )
+
+replace github.com/jackc/pgx/v5 v5.6.0 => patch.socket.dev/gopatch/ecc1833a-86bf-48c3-b15a-6f54981667d3/v5 v5.6.0-socketpatch.1
+
+replace golang.org/x/crypto v0.36.0 => patch.socket.dev/gopatch/2943e90e-0dff-44d4-a693-e5344f76a3f2 v0.36.0-socketpatch.1
