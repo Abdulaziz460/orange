@@ -162,6 +162,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  tar@6.2.1: socket-29e1b207:6.2.1
+
 importers:
 
   .:
@@ -2777,8 +2780,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+  tar@socket-29e1b207:6.2.1:
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/388baeb8-ec7f-44b3-b597-a15c2a90f9d2/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
 
   terser-webpack-plugin@5.6.1:
@@ -3778,7 +3781,7 @@ snapshots:
       npmlog: 5.0.1
       rimraf: 3.0.2
       semver: 7.8.5
-      tar: 6.2.1
+      tar: socket-29e1b207:6.2.1
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -6051,7 +6054,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@6.2.1:
+  tar@socket-29e1b207:6.2.1:
     dependencies:
       chownr: 2.0.0
       fs-minipass: 2.1.0

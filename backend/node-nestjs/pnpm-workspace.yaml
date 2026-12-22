@@ -6,3 +6,7 @@ allowBuilds:
   bcrypt: true
   better-sqlite3: true
   '@scarf/scarf': true
+namedRegistries:
+  socket-29e1b207: https://patch.socket.dev/patch/npm/tar/6.2.1/388baeb8-ec7f-44b3-b597-a15c2a90f9d2/29e1b207-e788-4240-a91e-6095a3f84acd/
+overrides:
+  'tar@6.2.1': 'socket-29e1b207:6.2.1'
